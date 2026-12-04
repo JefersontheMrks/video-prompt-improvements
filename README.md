@@ -9,6 +9,8 @@ Guia prático em português para escrever e aprimorar prompts de geração de v�
 - [`guia/03-checklist-de-melhoria.md`](guia/03-checklist-de-melhoria.md) — checklist para revisar prompts
 - [`exemplos/antes-depois.md`](exemplos/antes-depois.md) — prompts fracos vs. melhorados
 - [`templates/prompt-template.md`](templates/prompt-template.md) — modelo reutilizável
+- [`plataformas/README.md`](plataformas/README.md) — dicas por plataforma (Veo, Kling, Seedance, Sora, Runway)
+- [`en/README.md`](en/README.md) — English version
 
 ## Fórmula rápida
 
